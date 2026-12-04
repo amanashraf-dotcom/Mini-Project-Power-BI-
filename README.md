@@ -4,4 +4,4 @@ Student passionate about Data Science
 
 🌱 I'm currently learning PowerBI
 
-👨‍💻 All of my projects are available at https://github.com/amanashraf-dotcom/Mini-Project-Power-BI-/raw/refs/heads/main/Mini%20Project-1.pbix
+👨‍💻 All of my projects are available at https://github.com/amanashraf-dotcom/
